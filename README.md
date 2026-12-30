@@ -171,3 +171,8 @@ npm run validate # schema do nucleo + referencias cruzadas do repositorio
 `npm run validate` roda dois validadores em sequência
 (`scripts/validate-checks.mjs`, `scripts/validate-refs.mjs`) — o que cada
 um cobre está documentado no cabeçalho do próprio arquivo, não aqui.
+
+## Licença
+
+[MIT](LICENSE). Pode usar, adaptar e redistribuir, mantendo o aviso de
+copyright.

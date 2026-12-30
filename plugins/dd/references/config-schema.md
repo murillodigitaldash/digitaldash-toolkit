@@ -15,7 +15,7 @@ depois de aprovação explícita do usuário — ver `skills/setup/SKILL.md`.
 
 ```yaml
 versao: 1
-projeto: ecampanha
+projeto: loja-aurora
 stacks:
   runtime: [node, react]
   dados: supabase
