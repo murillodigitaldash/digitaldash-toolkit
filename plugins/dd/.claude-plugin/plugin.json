@@ -4,5 +4,6 @@
   "description": "Protocolo de performance e proteção de sistemas da Digital Dash: eixo Release (12 etapas) e eixo Postura sobre um núcleo único de checks",
   "author": { "name": "Murillo Azevedo", "email": "murillo@digitaldash.info" },
   "repository": "https://github.com/murillodigitaldash/digitaldash-toolkit",
+  "license": "MIT",
   "keywords": ["seguranca", "qualidade", "release", "lgpd", "protocolo"]
 }
